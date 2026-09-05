@@ -22,6 +22,14 @@ class MainApplication : Application(), ReactApplication {
 
   override fun onCreate() {
     super.onCreate()
+    val fontManager = com.facebook.react.common.assets.ReactFontManager.getInstance()
+    fontManager.addCustomFont(this, "Poppins", R.font.poppins)
+    fontManager.addCustomFont(this, "Poppins-Regular", R.font.poppins_regular)
+    fontManager.addCustomFont(this, "Poppins-Medium", R.font.poppins_medium)
+    fontManager.addCustomFont(this, "Poppins-SemiBold", R.font.poppins_semibold)
+    fontManager.addCustomFont(this, "Poppins-Bold", R.font.poppins_bold)
+    fontManager.addCustomFont(this, "Poppins-ExtraBold", R.font.poppins_extrabold)
+    fontManager.addCustomFont(this, "Poppins-Light", R.font.poppins_light)
     loadReactNative(this)
   }
 }
